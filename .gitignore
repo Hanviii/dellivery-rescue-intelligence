@@ -1,0 +1,23 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+.DS_Store
+
+# Private challenge data and local conversation records
+data/challenge/
+data/conversations.sqlite3
+data/*.sqlite3
+.env.*
+!.env.example
+
+# Local backups
+*.bak*
+
+# Source archives and obsolete backups
+*.zip
+*.bak*
+**/__pycache__/
+requirements-phase5.txt
